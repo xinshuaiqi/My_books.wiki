@@ -16,11 +16,11 @@
 
 ### Basic
 
-[[莫烦python](https://morvanzhou.github.io/) (python 入门+ Machine Learning)
+##### [[莫烦python](https://morvanzhou.github.io/) (python 入门+ Machine Learning)
 
-[TensorFlow 官方文档中文版](http://docs.pythontab.com/tensorflow/)
+##### [TensorFlow 官方文档中文版](http://docs.pythontab.com/tensorflow/)
 
-Keras Documentation](https://keras.io/) and [中文文档](https://keras-cn.readthedocs.io/en/latest/)
+##### Keras Documentation](https://keras.io/) and [中文文档](https://keras-cn.readthedocs.io/en/latest/)
 
 
 
@@ -56,13 +56,13 @@ Canaca; ANN; DL;
 
 ### Useful resources:
 
-A list of deep learning implementations in **biology**: [link](https://github.com/hussius/deeplearning-biology)
+##### A list of deep learning implementations in **biology**: [link](https://github.com/hussius/deeplearning-biology)
 
-A curated list of awesome deep learning applications in the field of **computational biology** [link](https://github.com/gokceneraslan/awesome-deepbio)
+##### A curated list of awesome deep learning applications in the field of **computational biology** [link](https://github.com/gokceneraslan/awesome-deepbio)
 
-**[Practical Deep Learning For Coders**](http://course.fast.ai/)
+##### **[Practical Deep Learning For Coders**](http://course.fast.ai/)
 
-[Udemy: Deep Learning A-Z™: Hands-On Artificial Neural Networks $$](https://www.udemy.com/deeplearning/)
+##### [Udemy: Deep Learning A-Z™: Hands-On Artificial Neural Networks $$](https://www.udemy.com/deeplearning/)
 
 
 
@@ -87,9 +87,27 @@ see my github for the downloaed course material
 
 ##### [Anshul Kundaje Teaching](https://sites.google.com/site/anshulkundaje/teaching)
 
-### Tutorials: https://sites.google.com/site/anshulkundaje/inotes
+Tutorials: https://sites.google.com/site/anshulkundaje/inotes
 
 
+
+
+
+### Chinese in ML
+
+##### Yifei Chen
+
+https://scholar.google.com/citations?user=ygovHrsAAAAJ&hl=en
+
+Department of Computer Science, University of California, Irvine, CA 92697, USA
+
+##### [JIAN ZHOU](http://www.princeton.edu/~jzthree/)
+
+http://www.princeton.edu/~jzthree/
+
+##### James Zhou
+
+https://sites.google.com/site/jamesyzou/home
 
 
 
@@ -100,19 +118,20 @@ see my github for the downloaed course material
 
 
 
+##### [Deep Learning for Genomics: A Concise Overview](https://arxiv.org/abs/1802.00810)
+
+
+
+##### [Deep learning for biology](https://www.nature.com/articles/d41586-018-02174-z)
+
+
+
 ##### [Deep Learning for Population Genetic Inference](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004845)
 
 ```
  * jointly inferring natural selection and demography
  
  * We find many regions of the genome that have experienced hard sweeps, and fewer under selection on standing variation (soft sweep) or balancing selection.
- 
- 
- 
- 
- 
- 
- 
  
 ```
 
@@ -164,21 +183,11 @@ An interview with Brendan Frey about realizing new possibilities in genomic medi
 
 
 
- 
-##### [Evaluation of convolutionary neural networks modeling of DNA sequences using ordinal versus one-hot encoding method](https://ieeexplore.ieee.org/abstract/document/8270400)
-##### "Whole-genome deep learning analysis reveals causal role of noncoding mutations in autism", Zhou et al 2018 <https://t.co/gv8KodjhDr>
+##### [TRAINING AND APPLYING GENOMIC DEEP LEARNING MODELS](https://blog.dnanexus.com/2018-05-31-training-and-applying-genomic-deep-learning-models/)
 
 
 
-### @@[Deep learning of genomic variation and regulatory network data](https://academic.oup.com/hmg/article-abstract/27/R1/R63/4966854)
-
-[A Telenti](https://scholar.google.com/citations?user=YkSJ7-8AAAAJ&hl=en&oi=sra), [C Lippert](https://scholar.google.com/citations?user=RVl8TE0AAAAJ&hl=en&oi=sra), [PC Chang](https://scholar.google.com/citations?user=8_8omVoAAAAJ&hl=en&oi=sra)… - Human molecular …, 2018 - academic.oup.com
-
-
-
-
-
-###  [**Opportunities** and **obstacles** for **deep learning** in **biology** and **medicine**](http://rsif.royalsocietypublishing.org/content/15/141/20170387.abstract)
+##### [**Opportunities** and **obstacles** for **deep learning** in **biology** and **medicine**](http://rsif.royalsocietypublishing.org/content/15/141/20170387.abstract)
 
 T Ching, [DS Himmelstein](https://scholar.google.com/citations?user=x9OwD9oAAAAJ&hl=en&oi=sra)… - Journal of The …, 2018 - rsif.royalsocietypublishing.org
 
@@ -198,15 +207,29 @@ This study implied that the performances of CNN for DNA motif discovery depends 
 
  
 
-## Books
+### Nice examples
+
+
+##### [Evaluation of convolutionary neural networks modeling of DNA sequences using ordinal versus one-hot encoding method](https://ieeexplore.ieee.org/abstract/document/8270400)
+##### "Whole-genome deep learning analysis reveals causal role of noncoding mutations in autism", Zhou et al 2018 <https://t.co/gv8KodjhDr>
+
+
+
+##### @@[Deep learning of genomic variation and regulatory network data](https://academic.oup.com/hmg/article-abstract/27/R1/R63/4966854)
+
+[A Telenti](https://scholar.google.com/citations?user=YkSJ7-8AAAAJ&hl=en&oi=sra), [C Lippert](https://scholar.google.com/citations?user=RVl8TE0AAAAJ&hl=en&oi=sra), [PC Chang](https://scholar.google.com/citations?user=8_8omVoAAAAJ&hl=en&oi=sra)… - Human molecular …, 2018 - academic.oup.com
+
+
+
+
+
+### Books
 
 [Hands-On Machine Learning with Scikit-Learn and TensorFlow](https://www.amazon.com/Hands-Machine-Learning-Scikit-Learn-TensorFlow/dp/1491962291/ref=sr_1_3?ie=UTF8&qid=1537500797&sr=8-3&keywords=machine+learning&dpID=51%252BkYprYK1L&preST=_SX218_BO1,204,203,200_QL40_&dpSrc=srch)
 
 [The Elements of Statistical Learning](https://www.amazon.com/Elements-Statistical-Learning-Prediction-Statistics/dp/0387848576/ref=sr_1_1?ie=UTF8&qid=1537500853&sr=8-1&keywords=the+elements+of+statistical+learning&dpID=41aQrQaPseL&preST=_SY291_BO1,204,203,200_QL40_&dpSrc=srch)
 
-[Deep Learning for Genomics: A Concise Overview](https://arxiv.org/abs/1802.00810)
 
-[Deep learning for biology](https://www.nature.com/articles/d41586-018-02174-z)
 
 
 
@@ -236,8 +259,5 @@ https://www.deepgenomics.com/
 
 
 
-### blogs
+### 
 
-TRAINING AND APPLYING GENOMIC DEEP LEARNING MODELS
-
-https://blog.dnanexus.com/2018-05-31-training-and-applying-genomic-deep-learning-models/
