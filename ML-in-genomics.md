@@ -10,21 +10,39 @@
 
 
 
+# Entry level knowledge:
 
 
-## People in ML
 
-##### Yann LeCun
+### Basic
+
+[[莫烦python](https://morvanzhou.github.io/) (python 入门+ Machine Learning)
+
+[TensorFlow 官方文档中文版](http://docs.pythontab.com/tensorflow/)
+
+Keras Documentation](https://keras.io/) and [中文文档](https://keras-cn.readthedocs.io/en/latest/)
+
+
+
+
+
+### People in ML
+
+##### Geoff Hinton, google, godfather of Deep learning
+
+University of Toronto Computer Science
+
+https://en.wikipedia.org/wiki/Geoffrey_Hinton
+
+
+
+##### Yann LeCun, facebook, father of CNN
 
 http://yann.lecun.com/
 
 https://en.wikipedia.org/wiki/Yann_LeCun
 
-##### Geoff Hinton
 
-University of Toronto Computer Science
-
-https://en.wikipedia.org/wiki/Geoffrey_Hinton
 
 ##### Yoshua Bengio
 
@@ -34,9 +52,9 @@ Canaca; ANN; DL;
 
 
 
+# Advanced knowledge
 
-
-## Useful resources:
+### Useful resources:
 
 A list of deep learning implementations in **biology**: [link](https://github.com/hussius/deeplearning-biology)
 
@@ -44,28 +62,20 @@ A curated list of awesome deep learning applications in the field of **computati
 
 **[Practical Deep Learning For Coders**](http://course.fast.ai/)
 
-
-
-### Basic
-
-[Keras Documentation](https://keras.io/) and [中文文档](https://keras-cn.readthedocs.io/en/latest/)
-
-[TensorFlow 官方文档中文版](http://docs.pythontab.com/tensorflow/)
-
-[莫烦python](https://morvanzhou.github.io/) (python 入门+ Machine Learning)
+[Udemy: Deep Learning A-Z™: Hands-On Artificial Neural Networks $$](https://www.udemy.com/deeplearning/)
 
 
 
-<<<<<<< HEAD
-Youtube
+### YouTube
 
 [Deep learning for genomics - Anshul Kundaje](https://youtu.be/X5mdoxR9qag)
 
-[James Zou: "Deep learning for genomics: Introduction and examples"](https://youtu.be/JYt1IqdDAPc)
+[James Zou: "Deep learning for genomics: Introduction and examples"](
+https://youtu.be/JYt1IqdDAPc)
 
 
 
-#### [James Zhou Teaching](https://sites.google.com/site/jamesyzou/teaching)
+##### [James Zhou Teaching](https://sites.google.com/site/jamesyzou/teaching)
 
 **CS 329M Algorithms of advanced machine learning.**  **(website)**https://canvas.stanford.edu/courses/51037
 
@@ -75,21 +85,16 @@ see my github for the downloaed course material
 
 
 
-#### [Anshul Kundaje Teaching](https://sites.google.com/site/anshulkundaje/teaching)
+##### [Anshul Kundaje Teaching](https://sites.google.com/site/anshulkundaje/teaching)
 
 ### Tutorials: https://sites.google.com/site/anshulkundaje/inotes
 
 
 
-=======
->>>>>>> 776b3d119837baa08a8d739438517a5758cfce3a
 
 
 
-
-
-
-## Papers:
+### Papers:
 
 ##### [Evolutionarily informed deep learning methods: Predicting transcript abundance from DNA sequence](https://www.biorxiv.org/content/early/2018/07/19/372367)
 
@@ -159,9 +164,8 @@ An interview with Brendan Frey about realizing new possibilities in genomic medi
 
 
 
-<<<<<<< HEAD
-[Evaluation of convolutionary neural networks modeling of DNA sequences using ordinal versus one-hot encoding method](https://ieeexplore.ieee.org/abstract/document/8270400)
-=======
+ 
+##### [Evaluation of convolutionary neural networks modeling of DNA sequences using ordinal versus one-hot encoding method](https://ieeexplore.ieee.org/abstract/document/8270400)
 ##### "Whole-genome deep learning analysis reveals causal role of noncoding mutations in autism", Zhou et al 2018 <https://t.co/gv8KodjhDr>
 
 
@@ -177,17 +181,6 @@ An interview with Brendan Frey about realizing new possibilities in genomic medi
 ###  [**Opportunities** and **obstacles** for **deep learning** in **biology** and **medicine**](http://rsif.royalsocietypublishing.org/content/15/141/20170387.abstract)
 
 T Ching, [DS Himmelstein](https://scholar.google.com/citations?user=x9OwD9oAAAAJ&hl=en&oi=sra)… - Journal of The …, 2018 - rsif.royalsocietypublishing.org
-
-```markdown
-
-```
-
-
-
-
-
-## Books
->>>>>>> 776b3d119837baa08a8d739438517a5758cfce3a
 
 ```markdown
 # Abstract:
@@ -211,25 +204,20 @@ This study implied that the performances of CNN for DNA motif discovery depends 
 
 [The Elements of Statistical Learning](https://www.amazon.com/Elements-Statistical-Learning-Prediction-Statistics/dp/0387848576/ref=sr_1_1?ie=UTF8&qid=1537500853&sr=8-1&keywords=the+elements+of+statistical+learning&dpID=41aQrQaPseL&preST=_SY291_BO1,204,203,200_QL40_&dpSrc=srch)
 
-
-
 [Deep Learning for Genomics: A Concise Overview](https://arxiv.org/abs/1802.00810)
-
-
 
 [Deep learning for biology](https://www.nature.com/articles/d41586-018-02174-z)
 
-## Tools
+
+
+
+
+### Tools
 
 [pysster](https://github.com/budach/pysster): 
 
-<<<<<<< HEAD
 **One_Hot_Encoder**
 
-=======
->>>>>>> 776b3d119837baa08a8d739438517a5758cfce3a
-	 training and interpretation of convolutional neural networks on biological sequence data
-	
 	**One_Hot_Encoder**
 
 Nucleus：基因组学的 TensorFlow 工具包（TensorFlow 开发顶峰 2018）
@@ -242,7 +230,7 @@ Nucleus：基因组学的 TensorFlow 工具包（TensorFlow 开发顶峰 2018）
 
 
 
-start-up
+### start-up
 
 https://www.deepgenomics.com/
 
