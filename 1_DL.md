@@ -26,4 +26,25 @@ regularization and optimization for deep learning
  - - SGD, SGD with momentum
  - - RMSProp
 
- 
+# L9 
+DL: great power, but poor interpretability
+* find important features in individual input examples
+  * perturbation 不安；扰乱
+  * backpropagate contribution
+  * deconvolutional nets
+
+
+# L13 **Protein Structure prediction**
+- amino acid residues
+- polypeptides
+- Structure level
+  - primary: AA seq
+  - secondary: local 
+    - alpha helix, beta sheet ...
+  - Tertiary: 
+  - Quaternary: 
+
+
+
+
+
