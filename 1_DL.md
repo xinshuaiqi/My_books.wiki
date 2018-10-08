@@ -17,13 +17,13 @@
 # L6
 regularization and optimization for deep learning
 - Regularization—prevent overfitting
--- Early stopping
--- L2 regularization (aka weight decay)
--- Multi-task learning; data augmentation
--- Dropout
+- - Early stopping
+- - L2 regularization (aka weight decay)
+- - Multi-task learning; data augmentation
+- - Dropout
 
 - Optimization—overcome underfitting
--- SGD, SGD with momentum
--- RMSProp
+ - - SGD, SGD with momentum
+ - - RMSProp
 
-
+ 
