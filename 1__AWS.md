@@ -1,6 +1,24 @@
-﻿EC2
+[TOC]
+
+
+
+#﻿EC2
 
 Amazon Elastic Compute Cloud (Amazon EC2) 是一种提供可调节计算容量的 Web 服务 – 简单来说，就是 Amazon 数据中心里的服务器 – 您可以使用它来构建和托管您的软件系统。
+
+### [On-Demand](https://aws.amazon.com/ec2/pricing/on-demand/) 按需
+
+### [Spot Instances](https://aws.amazon.com/ec2/spot/)
+
+### [Reserved Instances](https://aws.amazon.com/ec2/pricing/reserved-instances/)
+
+### [Dedicated Hosts](https://aws.amazon.com/ec2/dedicated-hosts/)
+
+###  
+
+
+
+
 
 
 
@@ -144,3 +162,39 @@ ith DynamoDB
 ### HPC
 https://aws.amazon.com/cn/hpc/?nc1=f_dr
 
+
+
+
+
+# Cost
+
+EC2: 
+
+| t2.2xlarge  | 8             | 变量 | 32 GiB  | 仅限 EBS          | 每小时 0.3712 USD  |
+| ----------- | ------------- | ---- | ------- | ----------------- | ------------------ |
+| m5.2xlarge  | 8             | 31   | 32 GiB  | 仅限 EBS          | 每小时 0.384 USD   |
+| m4.2xlarge  | 8             | 26   | 32 GiB  | 仅限 EBS          | 每小时 0.40 USD    |
+| c5.2xlarge  | 8             | 34   | 16 GiB  | 仅限 EBS          | 每小时 0.34 USD    |
+| r5.2xlarge  | 8             | 38   | 64 GiB  | 仅限 EBS          | 每小时 0.504 USD   |
+| r5d.2xlarge | 8             | 38   | 64 GiB  | 1 个 300 NVMe SSD | 每小时 0.576 USD   |
+| i3.2xlarge  | 8             | 27   | 61 GiB  | 1 x 1900 NVMe SSD | 每小时 0.624 USD   |
+| d2.2xlarge  | 8             | 28   | 61 GiB  | 6 x 2000 HDD      | 每小时 1.38 USD    |
+| m4.16xlarge | 64            | 188  | 256 GiB | 仅限 EBS          | 每小时 3.20 USD    |
+| c4.8xlarge  | $1.591 每小时 |      |         |                   | $1.508 每小时 预留 |
+| c4.8xlarge  | 36            | 132  | 60 GiB  | 仅限 EBS          | 每小时 1.591 USD   |
+| r4.16xlarge | 64            | 195  | 488 GiB | 仅限 EBS          | 每小时 4.256 USD   |
+| d2.8xlarge  | 36            | 116  | 244 GiB | 24 x 2000 HDD     | 每小时 5.52 USD    |
+
+0.4 * 24 * 7 = $67 /week
+
+$9.6 / day
+
+https://aws.amazon.com/cn/ec2/pricing/on-demand/
+
+https://aws.amazon.com/cn/ec2/pricing/reserved-instances/pricing/
+
+
+
+EFS
+
+1T ~ $300
