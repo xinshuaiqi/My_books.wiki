@@ -58,3 +58,12 @@ https://blog.azendoo.com/6-metrics-for-measuring-team-member-performance/
 9. **Staying Work-Focused**. Not letting your private life needlessly have an impact on your job, and not spending time at work attending to personal matters.
 
 10. **Listening Carefully**. People want to be heard, so you give people a chance to explain their ideas properly.
+
+
+**Treat your boss like a possible mentor. **
+If your boss sees potential in you as an employee, they may try to act as a mentor to you. It’s important to maintain a relationship with your boss that is professional and humble. Avoid acting like you know more about the job than your boss does or that you are not willing to learn new skills or to take their advice.[11]
+Having a mentor as your boss can lead to bigger career opportunities and the ability to expand your existing skill set.
+
+
+
+
