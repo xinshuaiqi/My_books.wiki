@@ -1,5 +1,1 @@
-Welcome to the My_notes wiki!
-
-0. Career
-1. Skills
-2. Research
+Welcome to the My_books wiki!
