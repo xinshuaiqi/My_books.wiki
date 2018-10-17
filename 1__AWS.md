@@ -145,7 +145,12 @@ https://aws.amazon.com/cn/iam/
 * create life-cycle role
 * permissions； public sharing
 * Versioning
+```
+aws s3 ls s3://
+aws s3 cp --sse AES256
 
+
+```
 
 ### IAM: Identity and access management
 user and group: police and roles
