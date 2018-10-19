@@ -44,24 +44,24 @@
     * lead teams to deliver software rapidly but sustainably. 
     * Experience in an industry R&D setting
 技术方面：
-    * Data science, including data capture, management, organization, analysis, and interpretation
-    * strong statistics and/or machine learning skills.
-    * experience in creating technical workflows and optimizing operations
-        *  bioinformatics pipelines,version control (Git), documentation, reusable libraries, and code testing. Maintainer of at least one open source project, such as an R package (on CRAN, Bioconductor, or Github) or Python library. 
-        *  machine learning models,
-        * database structure and design
-        * novel algorithms
-        * data visualizations, Spotfire/Tableau/Rshiny
-        * laboratory process analytics software, and
-        * web services.  cloud infrastructure: SGE, LSF, or AWS. 
-    * Experimental design and execution
-    * Programming: R or Python
-    * new technology for genome assembly and comparison, enabling research platforms in gene editing and trait integrationEnable the application of predictive analytics across the phases of the Biotech pipeline
-    * knowledge of plant pathology, plant breeding
-    * with strong statistics and/or machine learning skills.
-    * Genomics or Computational Biology expertise. 
-    * Ability to rapidly evaluate the utility of new computational technologies with a deep understanding of data analysis megatrends. 
-    * Demonstrated experience making strategic trade-offs in the development or implementation of computational systems.
+​    * Data science, including data capture, management, organization, analysis, and interpretation
+​    * strong statistics and/or machine learning skills.
+​    * experience in creating technical workflows and optimizing operations
+​        *  bioinformatics pipelines,version control (Git), documentation, reusable libraries, and code testing. Maintainer of at least one open source project, such as an R package (on CRAN, Bioconductor, or Github) or Python library. 
+​        *  machine learning models,
+​        * database structure and design
+​        * novel algorithms
+​        * data visualizations, Spotfire/Tableau/Rshiny
+​        * laboratory process analytics software, and
+​        * web services.  cloud infrastructure: SGE, LSF, or AWS. 
+​    * Experimental design and execution
+​    * Programming: R or Python
+​    * new technology for genome assembly and comparison, enabling research platforms in gene editing and trait integrationEnable the application of predictive analytics across the phases of the Biotech pipeline
+​    * knowledge of plant pathology, plant breeding
+​    * with strong statistics and/or machine learning skills.
+​    * Genomics or Computational Biology expertise. 
+​    * Ability to rapidly evaluate the utility of new computational technologies with a deep understanding of data analysis megatrends. 
+​    * Demonstrated experience making strategic trade-offs in the development or implementation of computational systems.
 
 ### 其他软实力：
 
@@ -235,4 +235,9 @@ https://www.projectsmart.co.uk/raci-matrix.php
 http://www.valuebasedmanagement.net/methods_raci.html
 https://en.wikipedia.org/wiki/Responsibility_assignment_matrix
 
+
+
+
+
+# Strategically thinking and critical thinking
 

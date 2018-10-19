@@ -1,4 +1,4 @@
-﻿
+
 # **Big Data & Data Science**
 [怎样进行大数据的入门级学习？知乎](https://www.zhihu.com/question/24761255/answer/59803163?utm_medium=social&utm_source=ZHShareTargetIDMore) 
 
@@ -23,7 +23,6 @@ www.zhihu.com/question/27630156)
 hdfs -dfs -ls
 ```
 
-
 ---
   * [Hadoop快速入门](https://hadoop.apache.org/docs/r1.0.4/cn/quickstart.html);
   * [Hadoop Map/Reduce教程](http://hadoop.apache.org/docs/r1.0.4/cn/mapred_tutorial.html); * [Hadoop 入门教程](http://hustlijian.github.io/tutorial/2015/06/19/Hadoop%E5%85%A5%E9%97%A8%E4%BD%BF%E7%94%A8.html)
@@ -40,13 +39,13 @@ hdfs -dfs -ls
 [ohn oins Data Scienceab ](http://hudaascience.org/courses.html)
 
  [Cheat heets or AI, ural eorks achine learing ee earning 
-	 * summary statistics, correlations, stratified sampling, hypothesis testing, random data generation
-	* classification and regression: support vector machines, logistic regression, linear regression, decision trees, naive Bayes classification
-	* collaborative filtering techniques including alternating least squares (ALS)
-	* cluster analysis methods including k-means, and Latent Dirichlet Allocation (LDA)
-	* dimensionality reduction techniques such as singular value decomposition (SVD), and principal component analysis (PCA)
+​	 * summary statistics, correlations, stratified sampling, hypothesis testing, random data generation
+​	* classification and regression: support vector machines, logistic regression, linear regression, decision trees, naive Bayes classification
+​	* collaborative filtering techniques including alternating least squares (ALS)
+​	* cluster analysis methods including k-means, and Latent Dirichlet Allocation (LDA)
+​	* dimensionality reduction techniques such as singular value decomposition (SVD), and principal component analysis (PCA)
 feature extraction and transformation functions
-	* optimization algorithms such as stochastic gradient descent, limited-memory BFGS (L-BFGS)
+​	* optimization algorithms such as stochastic gradient descent, limited-memory BFGS (L-BFGS)
 
 **RDD** is, essentially, the Spark representation of a set of data, spread across multiple machines, with APIs to let you act on it. [ref](https://stackoverflow.com/questions/34433027/what-is-rdd-in-spark)
 
@@ -62,9 +61,40 @@ feature extraction and transformation functions
 
 
 
+# Pachyderm/Kubernetes
+
+ http://www.pachyderm.io/
+
+https://pachyderm.readthedocs.io/en/latest/index.html
 
 
- 
+
+run the pipeline in a distributed, streaming fashion.
+
+as new data is added, the pipeline will automatically process it and output the results.
+
+
+
+https://pachyderm.readthedocs.io/en/latest/getting_started/beginner_tutorial.html
+
+
+
+
+
+https://kubernetes.io/
+
+What is Kubernetes
+
+https://www.youtube.com/watch?v=R-3dfURb2hA
+
+
+
+
+
+
+
+
+
 
 
 
