@@ -52,3 +52,49 @@
 
 ## touch file1 file2 file3
 create 3 new empty files. 
+
+
+
+
+
+
+
+
+# Cluster and HPC
+
+### https://www.oreilly.com/library/view/high-performance-linux/0596005709/ch01.html
+
+
+Centralized multiprocessors
+- uniform memory access (UMA)/symmetric multiprocessors (SMP)
+- nonuniform memory access (NUMA):
+  -  each CPU maintains its own piece of memory
+-  processor array
+  -  a type of vector computer built with a collection of identical, synchronized processing elements. 
+
+Cluster three elements:
+- a collection of individual computers, 
+- a network connecting those computers, and 
+- software that enables a computer to share work among the other computers via the network.
+
+
+Cluster structure
+-  symmetric cluster 
+  - each node can function as an individual computer
+  - Cluster management and security can be more difficult. Workload distribution can become a problem, making it more difficult to achieve optimal performance.
+- asymmetric architecture
+- high level of security
+- keep all customizations on head node 
+- performance limitations imposed by the cluster head
+
+I/O represents a particular challenge. It is often desirable to distribute a shared filesystem across a number of machines within the cluster to allow parallel access. 
+
+Network design is another key issue. Examples include hyper-tree, hyper-cube, butterfly, and shuffle-exchange networks.
+
+**High-availability clusters**, also called failover clusters, are often used in mission-critical applications. If you can't afford the lost business that will result from having your web server go down, you may want to implement it using a HA cluster.
+**load-balancing cluster **is to provide better performance by dividing the work among multiple computers. 
+
+
+
+
+
