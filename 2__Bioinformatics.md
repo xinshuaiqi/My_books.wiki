@@ -2,6 +2,11 @@
 
 # **Xinshuai Qi's Summary and Notes on Bioinformatics**
 #    -- by Xinshuai Qi
+
+[TOC]
+
+
+
 （last update on 12-4-2017）
 
 * [HarvardX Biomedical Data Science Open Online Training](http://rafalab.github.io/pages/harvardx.html)
@@ -55,6 +60,18 @@
 improvement
 * PILON https://github.com/broadinstitute/pilon/wiki
 * Quiver https://github.com/PacificBiosciences/GenomicConsensus
+
+
+
+### mummer4
+
+[mummer3 manual](http://mummer.sourceforge.net/manual/)
+
+**[mummerplots with ggplot2](https://jmonlong.github.io/Hippocamplus/2017/09/19/mummerplots-with-ggplot2/)**
+
+
+
+
 
 
 ## evaluation of the quality 
@@ -155,15 +172,16 @@ evaluation:
 #### Differential Expression
   * TopHat
   * Cufflinks
- 
+
  * [STAR RNA-Seq aligner](https://github.com/alexdobin/STAR)
-	 * to use cufflinks, you need to set FLAGS while run. 
+
+    * to use cufflinks, you need to set FLAGS while run. 
  * [**HISAT**](http://www.ccb.jhu.edu/software/hisat/index.shtml)
 	 * **[Tophat](http://www.ccb.jhu.edu/software/tophat/index.shtml)的升级版**
 	##  * use hierarchical , large set of small indexes. NOT one global index for the genome. 
 	* build on Bowtie2
 	  * use [FM-index](https://en.wikipedia.org/wiki/FM-index)
-	 
+	
 	 * [salmon](https://combine-lab.github.io/salmon/getting_started/)
 	* [**RSEM**](http://deweylab.github.io/RSEM/README.html)
 	* [HyLite gene expression in hybrid or poly]()
@@ -216,11 +234,11 @@ Differential Expression
   * [DAVID](https://david.ncifcrf.gov/)
   * [Gene Set Enrichment Analysis (GSEA)](http://software.broadinstitute.org/gsea/index.jsp)
   * WGCNA (https://labs.genetics.ucla.edu/horvath/CoexpressionNetwork/Rpackages/WGCNA/)
- 
+
 
 ## eQTL
   * [eQTL mapping using RNA-Seq data](https://github.com/molgenis/systemsgenetics/wiki/eQTL-mapping-analysis-cookbook-for-RNA-seq-data)
- 
+
 
 ## Alternative splicing
 * classification
@@ -302,7 +320,7 @@ The candidate gene approach to conducting genetic association studies focuses on
 -imputation: Using LD and Hapmap/1000 Genomes to Impute Untyped SNPs
 
 
- 
+
 # Phenotyping 
 [plantCV](http://plantcv.readthedocs.io/en/latest/)
 
