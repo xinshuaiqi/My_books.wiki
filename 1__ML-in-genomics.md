@@ -209,6 +209,10 @@ This study implied that the performances of CNN for DNA motif discovery depends 
 
 ### Nice examples
 
+##### By Lex Flagel
+The Unreasonable Effectiveness of Convolutional Neural Networks in Population Genetic Inference
+https://www.biorxiv.org/content/biorxiv/early/2018/10/22/336073.full.pdf
+https://github.com/flag0010/pop_gen_cnn
 
 ##### [Evaluation of convolutionary neural networks modeling of DNA sequences using ordinal versus one-hot encoding method](https://ieeexplore.ieee.org/abstract/document/8270400)
 ##### "Whole-genome deep learning analysis reveals causal role of noncoding mutations in autism", Zhou et al 2018 <https://t.co/gv8KodjhDr>
