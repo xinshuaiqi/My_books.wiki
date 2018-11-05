@@ -241,3 +241,44 @@ https://en.wikipedia.org/wiki/Responsibility_assignment_matrix
 
 # Strategically thinking and critical thinking
 
+# the leadership challenge
+Leaders take people and organization to places they have never been before. 
+
+Five practice
+* Model the way 
+* Inspire a shared vision
+* Challenge the process
+* Enable others to act
+* Encourage the heart. 
+
+Practice, reflection, humility, and commitment to make a difference
+
+Examples of Challenges:
+1. new product, cutting edge new service. 
+2. 
+
+
+
+**How to convince coworkers to adopt your new idea**
+Make a car and engine. 
+
+
+**How to Persuade senior people to agree with you**
+https://money.usnews.com/money/blogs/outside-voices-careers/2013/11/06/8-ways-to-persuade-your-boss-to-say-yes
+http://www.disciplinedagiledelivery.com/convincing-senior-management/
+0. Make yourself creditable, reliable. 
+1. Be prepared, with specific data, plan and reasons
+2. Run a small experiment. Start from a small request.
+3. Emphasize the value of this project/idea to the organization. Create a sense of urgency. 
+4. Be thoughtful about the pros and cons of this project. Have solution for the downsides. Explore the concerns.
+5. Research this person, and seek the right time.
+
+
+
+
+
+
+
+
+
+
