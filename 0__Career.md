@@ -273,6 +273,12 @@ http://www.disciplinedagiledelivery.com/convincing-senior-management/
 4. Be thoughtful about the pros and cons of this project. Have solution for the downsides. Explore the concerns.
 5. Research this person, and seek the right time.
 
+Kun:
+1. 要更加自信。不用太在意度。对的东西，每个人衡量的标准不一样。但是明显的错误，尽量要避免。
+2. 20%的人很容易exciting。但是剩下的80%是对评判起决定作用的。
+3. 有时候认准了，要坚持做下去。克服困难期。
+4. 敢于挑战权威，senior的人未必总是对的。也可能是僵化了。
+5. 归结到一起就是leadership. 
 
 
 
