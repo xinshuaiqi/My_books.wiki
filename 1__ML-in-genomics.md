@@ -259,9 +259,30 @@ Nucleus：基因组学的 TensorFlow 工具包（TensorFlow 开发顶峰 2018）
 
 ### start-up
 
+https://verily.com/
+* formerly known as Google Life Sciences 
+
+
+
 https://www.deepgenomics.com/
+predict the effects of a particular mutation based on its analyses of hundreds of thousands of examples of other mutations; even if there’s not already a record of what those mutations do.
+
+develop a database that provides predictions for how more than 300 million genetic variations could affect a genetic code
+
+### Overall start-up field in genomics
+https://medicalfuturist.com/top-companies-genomics
+
+* Personal genomics
+* Pharmacogenomics
+* Genomics combined with Artificial Intelligence
+* Precision Oncology/Medicine
+* Genetic ancestry
+* Sequencing tech
+    * Edico Genome: having sequenced a human genome in just 26 hours in 2015 
+    * the first data processor to ever be solely designed for genome sequencing, called DRAGEN.
+* CRISPR gene editing 
 
 
 
-### 
+ 
 
