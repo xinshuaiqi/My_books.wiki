@@ -1,4 +1,8 @@
-﻿# **Machine learning A-Z**
+[TOC]
+
+
+
+﻿# Machine learning A-Z**
 
 ## Regression
 #### Simple Linear Regression
@@ -9,8 +13,8 @@ in R:
     regressor=lm(formula=Salary~ YearsExperience, 
     					data = training_set)
     summary(regressor)
-	# the coefficients significance indicates how strong does x associate with the Y.
-	
+    # the coefficients significance indicates how strong does x associate with the Y.
+
 **X** independent variable
 
 **Y** dependent variable 
@@ -24,7 +28,6 @@ residual SD
 R<sup>2</sup>
 : the proportion of variance explained **(PVE)** by the regression. Range from [0,1]
 * close to 0, either the model is wrong, or the inherent error σ<sup>2</sup> is high.
-
 
 
 
@@ -82,7 +85,7 @@ Why choose variables
 	 1. select goodness of fit (eg Akaike criterion)
 	 2. construct all possible models (2square n -1)  10 columns =>1023 models
 	 3. Select the one with the best criterion. 
- 
+
  - score comparison 
 
 ---
@@ -149,7 +152,7 @@ Estimate the probability of 1 or 0
 find the best boundary; find the support vectors
 the line in the middle called: maximum margin hyperplane/classifier
 **Merits**
- 
+
 - apple like orange, orange like apple 
 
 
@@ -230,7 +233,7 @@ Solve interacting problems where the data observed up to time t is considered to
 
 
 # Deep learning 
- 
+
 
 
 
@@ -419,7 +422,7 @@ Also use K-fold cross validation to estimate the accuracy.
                                scoring = 'accuracy',
                                cv = 10,
                                n_jobs = -1) 
-							# n_jobs: in case working on large dataset
+    						# n_jobs: in case working on large dataset
     grid_search = grid_search.fit(X_train, y_train)
     best_accuracy = grid_search.best_score_
     best_parameters = grid_search.best_params_
@@ -437,6 +440,8 @@ High performance on large dataset
     classifier.fit(X_train, y_train)
 
  
+
+
 # Reinforcement learning
 - robot walking
 # Natural Language processing
@@ -523,26 +528,28 @@ More:
 
 
 
-# Keras
-[Keras 中文文档](https://keras-cn.readthedocs.io/en/latest/)
+ 
 
 
 
 
-
-
-## TensorFlow
+# TensorFlow https://www.tensorflow.org/
 * TensorFlow
   * [TensorFlow 官方文档中文版](tional etor Too T 官方http://m/tensorflow/)
   * [TensorFlow 中文](http://www.tensorfly.cn/tfdoc/get_started/introduction.html)
-* [TensorFlow official tutorial](https://www.t# TensorFlow
-* TensorFlow
-  * [TensorFlow 官方文档中文版](http://docs.pythontab.cothb.com/sofw/
+* https://github.com/xinshuaiqi/TensorFlow-Course
+* [Keras 中文文档](https://keras-cn.readthedocs.io/en/latest/)
+* [TensorFlow's Eager API](https://github.com/aymericdamien/TensorFlow-Examples/blob/master/notebooks/1_Introduction/basic_eager_api.ipynb)
+* [Tensor board basic](https://github.com/aymericdamien/TensorFlow-Examples/blob/master/notebooks/4_Utils/tensorboard_basic.ipynb)
+* [Thensor board advanced](https://github.com/aymericdamien/TensorFlow-Examples/blob/master/notebooks/4_Utils/tensorboard_advanced.ipynb)
 
- http://t.com/oN/
 
-   ras
-erhttsresearirosoto计算。
+
+
+
+
+
+
 
 ## Theano
 [Theano教程](http://deeplearning.net/software/theano/install.html#install)
