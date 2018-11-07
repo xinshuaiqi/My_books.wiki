@@ -269,6 +269,8 @@ predict the effects of a particular mutation based on its analyses of hundreds o
 
 develop a database that provides predictions for how more than 300 million genetic variations could affect a genetic code
 
+track record of publishing at top machine learning conferences (NIPS, ICML, ICLR) or has applied deep learning to genomics in a top life sciences journal.
+
 ### Overall start-up field in genomics
 https://medicalfuturist.com/top-companies-genomics
 
