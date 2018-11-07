@@ -284,7 +284,7 @@ https://medicalfuturist.com/top-companies-genomics
     * the first data processor to ever be solely designed for genome sequencing, called DRAGEN.
 * CRISPR gene editing 
 
-
-
+The Incredible Convergence Of Deep Learning And Genomics.pdf
+https://github.com/xinshuaiqi/My_books/blob/master/The%20Incredible%20Convergence%20Of%20Deep%20Learning%20And%20Genomics.pdf
  
 
