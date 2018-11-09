@@ -543,12 +543,31 @@ More:
 * [Tensor board basic](https://github.com/aymericdamien/TensorFlow-Examples/blob/master/notebooks/4_Utils/tensorboard_basic.ipynb)
 * [Thensor board advanced](https://github.com/aymericdamien/TensorFlow-Examples/blob/master/notebooks/4_Utils/tensorboard_advanced.ipynb)
 
+Underfitting: still room to improve the test data. 
+1. model is not powerful enough
+2. over-regularized 
+3. has simply not been trained long enough 
 
+How to avoid overfitting?
+1. more training data
+2. if not possible, regularization：constraints on the quantity and type of information your model can store. Focus on the most prominent patterns. 
+  * weight regularization
+  * dropout 
 
+Always keep this in mind: deep learning models tend to be good at fitting to the training data, but the real challenge is generalization, not fitting.
 
+L1 regularization, where the cost added is proportional to the absolute value of the weights coefficients (i.e. to what is called the "L1 norm" of the weights).
 
+L2 regularization, where the cost added is proportional to the square of the value of the weights coefficients (i.e. to what is called the "L2 norm" of the weights). L2 regularization is also called weight decay in the context of neural networks. Don't let the different name confuse you: weight decay is mathematically the exact same as L2 regularization.
 
+> kernel_regularizer=keras.regularizers.l2(0.001)
 
+Dropout:  randomly "dropping out" (i.e. set to zero) a number of output features of the layer during training
+>    keras.layers.Dense(16, activation=tf.nn.relu, input_shape=(NUM_WORDS,)),
+    keras.layers.Dropout(0.5),
+    keras.layers.Dense(16, activation=tf.nn.relu),
+    keras.layers.Dropout(0.5),
+    keras.layers.Dense(1, activation=tf.nn.sigmoid)
 
 
 ## Theano
